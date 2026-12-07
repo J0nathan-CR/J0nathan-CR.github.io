@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonathan Cisneros Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#16303b);--bg:light-dark(#fbfbf2,#0f2129);--ink:light-dark(#13242e,#e8f1f3);--soft:light-dark(#4a5b64,#a9bcc3);--brown:light-dark(#a8551b,#d8925c);--mag:light-dark(#d6127e,#ff5cad);--panel:light-dark(#ffffff,#132a33);--line:light-dark(#d9d6c6,#2b4551)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+h3{font-size:21px}
+a{color:var(--mag)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch;margin:0 0 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--sea) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+.nav b{font-weight:800;margin-right:auto}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 0}
+.nav a:hover,.nav a:focus-visible{color:var(--mag)}
+</style>
+<nav class="nav"><div class="wrap">
+<b>Jonathan Cisneros</b>
+<a href="#projects">Projects</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{background:var(--sea);position:relative}
+.hero .fig{position:relative;min-height:740px}
+.hero .fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{position:absolute;top:40px;left:max(5vw,16px);width:min(440px,calc(100% - 32px));background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:26px 28px;z-index:2}
+.legend h1{font-size:clamp(36px,4.6vw,52px)}
+.legend .role{font-size:19px;font-weight:600;margin:12px 0 10px}
+.legend p{margin:0 0 18px;color:var(--soft)}
+.keys{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--mag)}
+.btn.main{background:var(--mag);color:#fff}
+.btn.alt{color:var(--mag)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.route{animation:dash 40s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-680}}
+svg text{paint-order:stroke;stroke:var(--land);stroke-width:4px;stroke-linejoin:round}
+@media(max-width:899px){.hero .fig{min-height:0;display:flex;flex-direction:column}.legend{position:static;width:auto;margin:24px max(5vw,16px) 0}.hero .map{position:relative;height:600px}.hero .map>svg{position:absolute;inset:0;width:100%;height:100%}}
+@media(min-width:900px){.hero .map{position:absolute;inset:0}.hero .map>svg{width:100%;height:100%}}
+</style>
+<header class="hero"><div class="fig">
+<div class="legend">
+<h1>Jonathan Cisneros</h1>
+<div class="role">Junior full-stack web developer</div>
+<p>I build websites and web apps with React on the front end and Python and Flask on the back end. Based in Mexico City, working in US-friendly hours.</p>
+<div class="keys">
+<a class="btn main" href="#contact">Work with me</a>
+<a class="btn alt" href="https://github.com/J0nathan-CR">GitHub</a>
+</div>
+</div>
+<div class="map"><svg id="map" role="img" aria-label="Route map of skills: HTML and CSS, JavaScript, React, REST APIs, Python and Flask, SQL databases, JWT authentication, ending at your project"></svg></div>
+</div></header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about p{margin:0 0 14px;max-width:62ch}
+.facts{border-top:2px solid var(--ink);margin:0}
+.facts div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--soft)}
+.facts dd{margin:0;font-weight:600}
+@media(max-width:700px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about"><div class="wrap">
+<div>
+<h2>About me</h2>
+<p>I trained as a full-stack developer at 4Geeks Academy, where I built more than 25 projects, from static HTML pages to React apps connected to REST APIs and Flask back ends with SQL databases and user authentication.</p>
+<p>Before that I worked in IT, installing and maintaining software on company computers and keeping our server running. That job taught me what clients care about most: software that works every day, and someone who fixes problems quickly.</p>
+<p>I'm looking for freelance projects and junior developer roles where I can build useful things and keep growing.</p>
+</div>
+<dl class="facts">
+<div><dt>Location</dt><dd>Mexico City (UTC−6)</dd></div>
+<div><dt>Focus</dt><dd>Web apps, React, Flask APIs</dd></div>
+<div><dt>Languages</dt><dd>Spanish (native), English</dd></div>
+<div><dt>Available</dt><dd>Freelance and full-time</dd></div>
+<div><dt>Find me</dt><dd><a href="https://github.com/J0nathan-CR">github.com/J0nathan-CR</a></dd></div>
+</dl>
+</div></section>
+
+<style>
+.projects{background:var(--sea)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:24px 26px;display:flex;flex-direction:column}
+.card .top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.dot{flex:none;width:18px;height:18px;border-radius:50%;background:var(--panel);border:4px solid var(--mag)}
+.card p{margin:0 0 12px;color:var(--soft)}
+.card ul{margin:0 0 16px;padding-left:20px}
+.card li{margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 14px}
+.chips span{font-size:14px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--brown) 14%,transparent);color:var(--ink)}
+.card a{font-weight:800;text-decoration:none}
+.card a:hover,.card a:focus-visible{text-decoration:underline}
+.star{background:var(--panel);border:2px solid var(--mag);border-radius:6px;padding:clamp(22px,3vw,36px);margin-bottom:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,3vw,40px)}
+.star .tag{display:inline-block;font-size:14px;font-weight:800;color:var(--mag);margin-bottom:10px}
+.star h3{font-size:clamp(24px,2.6vw,32px);margin-bottom:12px}
+.star p{color:var(--soft);margin:0 0 18px}
+.star-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.star h4{margin:0 0 8px;font-size:17px}
+.star ul{margin:0 0 14px;padding-left:20px}
+.star li{margin-bottom:6px}
+@media(max-width:900px){.star{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.star-cols{grid-template-columns:minmax(0,1fr)}}
+.more{margin-top:28px}
+.more h3{margin-bottom:10px}
+.more .list{display:flex;flex-wrap:wrap;gap:8px 18px}
+.more a{color:var(--ink);font-weight:600}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band projects" id="projects"><div class="wrap">
+<h2>Featured projects</h2>
+<p class="lead">Real code with its full history on GitHub, led by our team e-commerce store.</p>
+<article class="star">
+<div class="star-head">
+<span class="tag">Team project · 4 developers · October 2025</span>
+<h3>ShopNow, a full-stack e-commerce store</h3>
+<p>An online store where shoppers browse products by category and fill a cart, while vendors and admins manage the catalog. Built with React, Flask and PostgreSQL.</p>
+<a class="btn main" href="https://github.com/4GeeksAcademy/grupo-2-pt-54-proyecto-final-ecommerce/tree/development">View the code on GitHub</a>
+</div>
+<div class="star-cols">
+<div><h4>What the store does</h4><ul>
+<li>Product catalog by categories, product search and a detail page for each product</li>
+<li>Shopping cart with quantities, totals in MXN and free shipping over $999</li>
+<li>Sign-up, login and logout with JWT, plus user verification and password reset</li>
+<li>Protected routes, so only signed-in users reach the cart</li>
+<li>Vendors and admins create, edit and delete products, with an admin detail view</li>
+</ul></div>
+<div><h4>My part</h4><ul>
+<li>Built the main product view and the navigation bar with the categories menu</li>
+<li>Built the shopping cart: add, remove, change quantities, subtotal, shipping and total</li>
+<li>Made the visual design updates across the store</li>
+<li>Merged my work through pull requests on feature branches</li>
+</ul>
+<div class="chips"><span>React</span><span>Flask</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>JWT</span><span>Bootstrap</span></div></div>
+</div>
+</article>
+<div class="grid" id="cards"></div>
+<div class="more">
+<h3>More practice projects</h3>
+<div class="list" id="more"></div>
+</div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;border-top:2px solid var(--ink);padding-top:24px}
+.svc h3{font-size:19px;margin-bottom:8px}
+.svc p{margin:0;color:var(--soft)}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services"><div class="wrap">
+<h2>How I can help</h2>
+<p class="lead">Small, well-defined jobs are where I do my best work right now.</p>
+<div class="svc">
+<div><h3>Websites and landing pages</h3><p>Responsive pages for small businesses, built with HTML, CSS, JavaScript and React.</p></div>
+<div><h3>React features and fixes</h3><p>New components, forms, routing and bug fixes in existing React apps.</p></div>
+<div><h3>APIs and back end</h3><p>REST APIs in Python and Flask, connected to SQL databases.</p></div>
+<div><h3>Logins and user accounts</h3><p>Sign-up and login with hashed passwords, JWT tokens and protected pages.</p></div>
+</div>
+</div></section>
+
+<style>
+.exp{background:var(--land)}
+.exp .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.item{border-top:2px solid var(--ink);padding-top:18px}
+.item .when{color:var(--soft);font-weight:600;margin:6px 0 10px}
+.item ul{margin:0;padding-left:20px}
+.item li{margin-bottom:6px}
+@media(max-width:760px){.exp .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band exp" id="experience"><div class="wrap">
+<div>
+<h2>Experience</h2>
+<div class="item">
+<h3>IT systems support · Ferregama</h3>
+<div class="when">Mexico City · March 2026 – November 2026</div>
+<ul>
+<li>Installed, configured, updated and maintained software on company workstations</li>
+<li>Troubleshot software issues so employees could keep working</li>
+<li>Monitored the company server to keep it up and prevent outages</li>
+</ul>
+</div>
+</div>
+<div>
+<h2>Education</h2>
+<div class="item">
+<h3>Full-Stack Software Development · 4Geeks Academy</h3>
+<div class="when">Coding bootcamp · 2025</div>
+<ul>
+<li>Front end: HTML5, CSS, Bootstrap, JavaScript, React, React Router</li>
+<li>Back end: Python, Flask, SQLAlchemy, REST APIs, SQL</li>
+<li>Authentication with JWT and bcrypt, unit testing with Jest, Git and GitHub</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.contact p{margin:0;max-width:56ch;color:color-mix(in srgb,var(--bg) 78%,var(--ink))}
+.contact .keys{justify-content:flex-end}
+.contact .btn.alt{color:var(--bg);border-color:var(--bg)}
+.foot{font-size:14px;color:var(--soft);padding:18px max(5vw,16px);text-align:center}
+@media(max-width:700px){.contact .wrap{grid-template-columns:minmax(0,1fr)}.contact .keys{justify-content:flex-start}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+<div>
+<h2>Let's build your project</h2>
+<p>Tell me what you need and I'll reply with a clear plan and timeline. You can hire me on Upwork, where I work as Jonathan Cisneros, or look through my code on GitHub first.</p>
+</div>
+<div class="keys">
+<a class="btn main" href="https://www.upwork.com">Hire me on Upwork</a>
+<a class="btn alt" href="https://github.com/J0nathan-CR">See my GitHub</a>
+</div>
+</div></section>
+<div class="foot">Jonathan Cisneros · Full-stack web developer · Mexico City</div>
+
+<script>
+{
+const gh='https://github.com/J0nathan-CR/';
+const projects=[
+{t:'Authentication app',d:'Full sign-up and login flow connecting a React front end to a Flask API.',f:['Sign-up and login endpoints in Flask','Passwords hashed with bcrypt','JWT access tokens and protected React routes','Logout and session handling'],s:['React','Flask','JWT','bcrypt','SQLAlchemy'],r:'authentication-flaskreact-jwt'},
+{t:'Star Wars REST API',d:'A Flask API with a relational database of users, characters, planets and favorites.',f:['Endpoints to list users, people and planets','Add and remove favorite characters and planets','Relational models with SQLAlchemy','Clear error responses for missing records'],s:['Python','Flask','REST API','SQLAlchemy','SQL'],r:'starwars-api-rest'},
+{t:'Contact manager',d:'A React app to manage contacts through a live REST API.',f:['Create, read, update and delete contacts','Global state with a reducer','Confirmation dialog before deleting','Routes for list, add and edit views'],s:['React','React Router','fetch API','Bootstrap'],r:'exercise-contactlist'},
+{t:'Star Wars blog',d:'A React reading app with characters, planets and a favorites list.',f:['Card grid loaded from an external API','Detail page for each item','Favorites list with add and remove','Responsive layout with Bootstrap'],s:['React','React Router','REST API','Bootstrap'],r:'exercise-starwars-blog'}
+];
+const more=[['Todo list with API','exercise-todos-fetch'],['Unit tests with Jest','exercise-unittest-withjest'],['React landing page','exercise-landingpage-react'],['Instagram database model','instagram-database'],['Family static API','exercise-family-static-api'],['Random card generator','exercise-randomcardgenerator'],['Instagram photo feed','exercise-instagram_photo_feed']];
+document.getElementById('cards').innerHTML=projects.map(p=>`<article class="card"><div class="top"><span class="dot"></span><h3>${p.t}</h3></div><p>${p.d}</p><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><div class="chips">${p.s.map(x=>`<span>${x}</span>`).join('')}</div><a href="${gh}${p.r}">View code on GitHub →</a></article>`).join('');
+document.getElementById('more').innerHTML=more.map(m=>`<a href="${gh}${m[1]}">${m[0]}</a>`).join('');
+
+const stops=[['HTML & CSS','Photo feed'],['JavaScript','Card generator'],['React','ShopNow store'],['REST APIs','Star Wars blog'],['Python & Flask','Star Wars API'],['SQL databases','SQLAlchemy models'],['JWT auth','Login app'],['Your project','Next stop']];
+const s=document.getElementById('map');
+const draw=()=>{
+const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+const wide=window.innerWidth>=900;
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const blob=(cx,cy,rx,ry,k)=>{seed=11;let pts=[];for(let i=0;i<14;i++){const a=i/14*Math.PI*2;const w=1+(rnd()-.5)*.18;pts.push([cx+Math.cos(a)*rx*w*k,cy+Math.sin(a)*ry*w*k])}let d='';for(let i=0;i<pts.length;i++){const p=pts[i],q=pts[(i+1)%pts.length];const m=[(p[0]+q[0])/2,(p[1]+q[1])/2];d+=(i?'Q':'M'+((pts[pts.length-1][0]+p[0])/2)+','+((pts[pts.length-1][1]+p[1])/2)+'Q')+p[0]+','+p[1]+' '+m[0]+','+m[1]}return d+'Z'};
+const cx=W/2,cy=wide?H*.58:H/2,rx=W*.56,ry=wide?H*.5:H*.52;
+let g=`<path d="${blob(cx,cy,rx,ry,1)}" fill="var(--land)"/>`;
+for(let k=.84;k>.3;k-=.16)g+=`<path d="${blob(cx,cy,rx,ry,k)}" fill="none" stroke="var(--brown)" stroke-opacity=".3" stroke-width="1.2"/>`;
+const n=stops.length;let pts=[];
+if(wide){const x0=W*.07,x1=W*.93,y0=H*.74,y1=H*.88;for(let i=0;i<n;i++)pts.push([x0+(x1-x0)*i/(n-1),i%2?y1:y0])}
+else{const y0=40,y1=H-50;for(let i=0;i<n;i++)pts.push([i%2?W*.2:W*.14,y0+(y1-y0)*i/(n-1)])}
+let d=`M${pts[0][0]},${pts[0][1]}`;
+for(let i=1;i<n;i++){const a=pts[i-1],b=pts[i];d+=wide?` C${(a[0]+b[0])/2},${a[1]} ${(a[0]+b[0])/2},${b[1]} ${b[0]},${b[1]}`:` C${a[0]},${(a[1]+b[1])/2} ${b[0]},${(a[1]+b[1])/2} ${b[0]},${b[1]}`}
+g+=`<path d="${d}" fill="none" stroke="var(--mag)" stroke-width="7" stroke-linecap="round" stroke-opacity=".18"/>`;
+g+=`<path d="${d}" fill="none" stroke="var(--mag)" stroke-width="3.5" stroke-dasharray="10 7" stroke-linecap="round" class="route"/>`;
+pts.forEach((p,i)=>{const last=i===n-1;const r=last?15:9;
+g+=`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${last?'var(--mag)':'var(--land)'}" stroke="var(--mag)" stroke-width="4"/>`;
+if(last)g+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="var(--land)"/>`;
+let tx,ty,anc;
+if(wide){tx=p[0];anc='middle';ty=i%2?p[1]+34:p[1]-38}else{tx=p[0]+28;anc='start';ty=p[1]-3}
+g+=`<text x="${tx}" y="${ty}" text-anchor="${anc}" font-size="${last?17:15}" font-weight="800" fill="${last?'var(--mag)':'var(--ink)'}">${stops[i][0]}</text>`;
+g+=`<text x="${tx}" y="${ty+18}" text-anchor="${anc}" font-size="13" fill="var(--soft)">${stops[i][1]}</text>`;
+});
+const nx=wide?W-46:W-40,ny=wide?60:44;
+g+=`<g transform="translate(${nx},${ny})"><circle r="22" fill="var(--panel)" stroke="var(--ink)" stroke-width="1.5"/><path d="M0,-17 L6,0 L0,17 L-6,0Z" fill="var(--ink)"/><path d="M0,-17 L6,0 L-6,0Z" fill="var(--mag)"/></g>`;
+s.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+window.addEventListener('resize',draw);
+}
+</script>
+</body>
+</html>
